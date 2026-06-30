@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Tooling caches
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# AI client local state / config (machine-specific)
+.claude/
+.mcp.json
+
+# OS junk
+.DS_Store
+Thumbs.db
