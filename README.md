@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/daniel-koc-chromium-codesearch-mcp-badge.png)](https://mseep.ai/app/daniel-koc-chromium-codesearch-mcp)
+
 # chromium-codesearch-mcp
 
 **A token-preserving MCP server for searching Chromium source code.**
